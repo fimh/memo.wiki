@@ -196,3 +196,18 @@ Total order
 Notation
 
 * `↔`, [if and only if](https://en.wikipedia.org/wiki/If_and_only_if) (shortented iff)
+
+Closure
+
+* definition
+	* `Closure` describes the case when the results of a mathematical operation are always defined.
+* sample
+	* addition has closure in ordinary arithmetic. whenever one adds two numbers, the answer is a number. the same is true of multiplication.
+	* division `does not` have closure, because division by 0 is not defined.
+	* in the [`natural numbers`](https://simple.m.wikipedia.org/wiki/Natural_numbers), subtraction does not have closure, but in the [`integers`](https://simple.m.wikipedia.org/wiki/Integers) subtraction does have closure. because subtraction of two numbers can produce a negative number, which is not a natural number, but it is an integer.
+* types
+	* finite closure - ordinary closure is called finite closure (i.e. the above samples)
+	* infinite closure - the definition of a [`topological space`](https://simple.m.wikipedia.org/wiki/Topological_space) mentions infinite closure
+		* open spaces have (finite) closure of [intersection](https://simple.m.wikipedia.org/wiki/Intersection). open sets have infinite closure of [union](https://simple.m.wikipedia.org/wiki/Union_(set_theory))
+
+for details, refer to [Closure (mathematics)](https://simple.m.wikipedia.org/wiki/Closure_(mathematics))
