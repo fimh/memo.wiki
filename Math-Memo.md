@@ -211,3 +211,7 @@ Closure
 		* open spaces have (finite) closure of [intersection](https://simple.m.wikipedia.org/wiki/Intersection). open sets have infinite closure of [union](https://simple.m.wikipedia.org/wiki/Union_(set_theory))
 
 for details, refer to [Closure (mathematics)](https://simple.m.wikipedia.org/wiki/Closure_(mathematics))
+
+Interesting Reads
+
+* [Multiplication: a geometric interpretation](https://sites.google.com/site/butwhymath/algebra/multiplication-a-geometric-interpretation) - understanding basic arithmetic operations (add/subtraction/multiplication/division) in a different way
