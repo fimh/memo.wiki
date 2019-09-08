@@ -215,3 +215,8 @@ for details, refer to [Closure (mathematics)](https://simple.m.wikipedia.org/wik
 Interesting Reads
 
 * [Multiplication: a geometric interpretation](https://sites.google.com/site/butwhymath/algebra/multiplication-a-geometric-interpretation) - understanding basic arithmetic operations (add/subtraction/multiplication/division) in a different way
+
+Symbol pushing vs. geometric interpretation
+
+* [How to see symbol manipulation from an intuitive perspective in math?](https://math.stackexchange.com/questions/1530840/how-to-see-symbol-manipulation-from-an-intuitive-perspective-in-math)
+* [Understanding by symbol pushing is not real understanding.](https://news.ycombinator.com/item?id=2361584)
