@@ -31,6 +31,32 @@ data class
 
 > for details, refer to [Data Classes](https://kotlinlang.org/docs/reference/data-classes.html)
 
+scope functions
+* call such a function on an object with a [lambda expression](https://kotlinlang.org/docs/reference/lambdas.html)
+* make your code more concise and readable
+* basically, these functions do the same: execute a block of code on an object. what's different is how this object becomes available inside the block and what is the result of the whole expression (as the following table)
+* recommendations on their usage
+    * according to the way to refer to the context object
+        * having the context object as a receiver (`this`) - for lambdas that mainly operate on the object members: call its functions or assign properties
+        * having the context object as a lambda argument (`it`)
+            * better when the object is mostly used as an argument in functions calls
+            * better if you use multiple variables in the code block
+            * you can provide a custom name for the context object inside the scope
+    * according to the return value
+        * context object
+            * can be included into **call chains** as side steps (continue chaining function calls on the same object after them)
+            * can be used in return statements of functions returning the context object
+
+| scope function | the way to refer to the context object | return value |
+| -------- | -------- | -------- |
+| `with`     | `this`(as a lambda receiver)     | lambda result     |
+| `run`     | `this`     | lambda result     |
+| `apply`     | `this`     | context object     |
+| `let`     | `it`(as a lambda argument)     | lambda result     |
+| `also`     | `it`     | context object     |
+
+> for details, refer to [Scope Functions](https://kotlinlang.org/docs/reference/scope-functions.html)
+
 ## DSA
 
 data structures
