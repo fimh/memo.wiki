@@ -45,3 +45,14 @@ data structures
 * String
     * `String` - immutable string, just as Java
     * `StringBuilder` - mutable string, typealias `java.lang.StringBuilder`
+
+collection data operation functions
+* `map`
+* `filter`
+* `flatmap`
+* `drop`
+* `take`
+* `zip`
+
+> if you're familar with the reactivex framework, you'll find it similar  
+> for details, refer to [Common operations](https://kotlinlang.org/docs/reference/collection-operations.html#common-operations)
